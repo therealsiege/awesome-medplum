@@ -1,0 +1,19 @@
+# Firecrawl research data (not part of the curated list)
+.firecrawl/
+
+# macOS
+.DS_Store
+
+# Node.js (if adding tooling later)
+node_modules/
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
